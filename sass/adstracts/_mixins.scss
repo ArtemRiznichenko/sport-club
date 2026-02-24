@@ -1,0 +1,29 @@
+@mixin tab($breakpoint){
+    @media screen and (min-width:$breakpoint){
+        @content;
+    }
+}
+@mixin desk($breakpoint){
+    @media screen and (min-width:$breakpoint){
+        @content;
+    }
+}
+@mixin btn($fz,$bg){
+    font-size: $fz;
+    background-color: $bg;
+}
+@mixin retina($device-ratio,$dpi,$dppx){
+    @media (min-device-pixel-ratio:$device-ratio),
+    (min-resolution:$dpi),
+    (min-resolution:$dppx)
+    {
+        @content;
+    }
+}
+
+@mixin background-image($webp,$fallback){
+    @supports (background-image:url("#{$webp}")){
+        background-image:url("#{$webp}");
+    }
+    background-image:url("#{$fallback}");
+}

@@ -123,8 +123,16 @@ vertical-align: middle;
 color: #F4F2F1;
 padding-left: 16px;
 }
-.abonements-list{
-    /* outline: 2px solid black; */
+.sportbar-list-product-item{
+margin: 0 auto;
+outline: 2px solid black;
+}
+.sportbar-list-product-img{
+    display: block;
+    margin: 0 auto;
+}
+.portbar-list-product{
+
 }
 .abonements-list-duration{
 
@@ -309,7 +317,21 @@ line-height: 24px;
 letter-spacing: 0.5%;
 text-align: center;
 vertical-align: middle;
-color: #FF3002;
+color:  #FF3002;
+border: 1px solid #FF3002;
+background-color: #F4F2F1;
+padding-right: 24px;
+padding-left: 24px;
+padding-top: 12px;
+padding-bottom: 12px;
+border-radius: 5px;
+}
+.sport-bar-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 120px;
+    outline: 2px solid black;
 }
 /* gelery */
 .gelery{
