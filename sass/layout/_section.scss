@@ -1,6 +1,6 @@
 .section-first{
     @include background-image("../../img/Mobile-1x.webp", "../../img/Mobile-1x.png");
-    padding: 118px 0;
+    padding: 118px 100px;
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -8,7 +8,7 @@
         @include background-image("../../img/Mobile-2x.webp", "../../img/Mobile-2x.png");
     }
     @include desk(1199px){
-        padding: 200px 0;
+        padding: 200px 100px;
         @include background-image("../../img/Deskop-1x.webp","../../img/Deskop-1x.png");
         @include retina(2,192dpi,2dppx) {
             @include background-image("../../img/Deskop-2x.webp", "../../img/Deskop-2x.png");

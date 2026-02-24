@@ -22,8 +22,9 @@
 }
 
 @mixin background-image($webp,$fallback){
+     background-image:url("#{$fallback}");
+
     @supports (background-image:url("#{$webp}")){
         background-image:url("#{$webp}");
     }
-    background-image:url("#{$fallback}");
 }
